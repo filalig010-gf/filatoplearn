@@ -1,0 +1,59 @@
+{
+  "quizzes": [
+    {
+      "id": 1,
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "High Text Markup Language",
+        "Hyper Tabular Markup Language",
+        "None of the above"
+      ],
+      "correctAnswer": "Hyper Text Markup Language"
+    },
+    {
+      "id": 2,
+      "question": "Which language is used for styling web pages?",
+      "options": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP"
+      ],
+      "correctAnswer": "CSS"
+    },
+    {
+      "id": 3,
+      "question": "What does CSS stand for?",
+      "options": [
+        "Cascading Style Sheets",
+        "Colorful Style Sheets",
+        "Computer Style Sheets",
+        "Creative Style Sheets"
+      ],
+      "correctAnswer": "Cascading Style Sheets"
+    },
+    {
+      "id": 4,
+      "question": "Which is not a JavaScript framework?",
+      "options": [
+        "React",
+        "Angular",
+        "Django",
+        "Vue"
+      ],
+      "correctAnswer": "Django"
+    },
+    {
+      "id": 5,
+      "question": "What is the purpose of a database?",
+      "options": [
+        "To store data",
+        "To process data",
+        "To visualize data",
+        "To delete data"
+      ],
+      "correctAnswer": "To store data"
+    }
+  ]
+}
